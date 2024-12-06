@@ -1,7 +1,5 @@
 Welcome to the BlindSpot wiki!
 
-This documentation will describe BlindSpot should be installed as well as how users should use the app.
-
 # What is BlindSpot?
 
 Time management is critical in today’s fast-paced world. Existing productivity tools only focus on scheduling significant events like meetings and appointments. However, users often struggle with staying on track because they overlook smaller, everyday tasks that add up throughout the day. These micro-tasks, such as preparing for a meeting, commuting, packing bags, or washing dishes, can lead to schedule disruptions if not accounted for. As a result, sticking to a planned timeline can be difficult and can create the false notion that we’re “falling behind”.
