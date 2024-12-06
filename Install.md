@@ -4,7 +4,7 @@ Download BlindSpot: https://github.com/benguo2003/BlindSpot
 
 BlindSpot uses [node.js](https://nodejs.org/en/download/package-manager) to run. Please install node js to use BlindSpot.
 
-After downloading node.js as well as the repository, the user will navigate to the repository directory labeled BlindSpot. From there they will run the following command:
+After downloading node.js as well as the repository, the user will navigate to the repository directory labeled BlindSpot. In that directory, navigate to the directory also labeled BlindSpot. From there they will run the following command:
 
 npm install
 
