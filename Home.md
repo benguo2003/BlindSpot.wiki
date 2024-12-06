@@ -1,4 +1,4 @@
-Welcome to the BlindSpot wiki!
+![Screenshot 2024-12-05 at 8 07 44 PM](https://github.com/user-attachments/assets/8bbeb9c8-f90d-49a2-b655-5da66db6f37c)
 
 # What is BlindSpot?
 
