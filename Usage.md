@@ -40,12 +40,17 @@ Upon hitting the sign up here button, the user will be prompted with the followi
 After the user inputs their information, they can then proceed to hit sign up button.
 
 # Surveys 
-The user will be prompted with a variety of questions about how on time they are with common task.
+Surgery's are designed to help users find their blindspots. This is done by seeing which common tasks the user struggles to complete on time as well as how long it usually take the user to complete said task. 
 
-Example:
+First, the user answers based on a qualitative description: 
 
 <img width="374" alt="Screenshot 2024-12-05 at 10 25 40 PM" src="https://github.com/user-attachments/assets/a1901dc6-b9ac-452c-9bf2-6d48e2fac37f">
 
+Then the use answers using a quantitive description: 
+
+<img width="374" alt="Screenshot 2024-12-05 at 10 26 28 PM" src="https://github.com/user-attachments/assets/a3723884-5ae4-4018-a35f-dd35acee0ed0">
+
+After completing the surveys section, the users calendar should be filled with events that reflect their survey answers. 
 
 # Schedule 
 
