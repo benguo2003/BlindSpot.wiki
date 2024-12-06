@@ -58,6 +58,23 @@ Then the use answers using a quantitive description(Note: if a user answered the
 After completing the surveys section, the users [schedule](#Schedule) should be filled with events that reflect their survey answers. 
 
 # Schedule 
+Users will navigate to their schedule page by hitting the home button:
+
+<img width="371" alt="Screenshot 2024-12-06 at 1 26 47 PM" src="https://github.com/user-attachments/assets/61d33955-c38f-46d7-9d73-fe8e850a81ed">
+
+The user can navigate between weeks by hitting the arrows:
+
+<img width="372" alt="Screenshot 2024-12-06 at 1 33 40 PM" src="https://github.com/user-attachments/assets/68c78ead-d491-494f-90bc-48184ad35426">
+
+The user can navigate between days by tapping which days:
+
+<img width="373" alt="Screenshot 2024-12-06 at 1 34 11 PM" src="https://github.com/user-attachments/assets/8b1744fd-4eaf-46e6-9b63-48917b1b46df">
+
+The user will see upcoming events in the upcoming events section. Here they can hold and scroll to see their daily event:
+
+<img width="374" alt="Screenshot 2024-12-06 at 1 35 09 PM" src="https://github.com/user-attachments/assets/821c8711-a83e-494d-940c-584a9c936055">
+
+To add events, user will need to navigate to the [calendar](#Calendar).
 
 # Calendar 
 
