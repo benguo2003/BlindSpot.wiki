@@ -22,5 +22,5 @@ The user will then be prompted with the following screen, please follow its dire
 
 <img width="582" alt="Screenshot 2024-12-06 at 2 34 16 PM" src="https://github.com/user-attachments/assets/d615fdf7-4878-43c6-af31-4a1ec1b74bbf">
 
-A user can use BlindSpot by either having a proper mobile simulator or downloading the expo go app on their phone such that they can scan the QR code to open the app on the expo go app on their phone.
+A user can use BlindSpot by either having a proper mobile simulator or downloading the expo go app on their phone such that they can scan the QR code to open the app on the [expo go](https://expo.dev/go) app on their phone.
 
