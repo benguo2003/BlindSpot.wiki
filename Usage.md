@@ -1,1 +1,5 @@
-This page will describe how to use BlindSpot!
+# Sign In 
+After launching BlindSpot, the app will open with this page
+<img width="373" alt="Screenshot 2024-12-05 at 7 43 20 PM" src="https://github.com/user-attachments/assets/41484bc5-06d0-45bb-a6d2-9edfd2acea0f">
+
+# Sign Up
