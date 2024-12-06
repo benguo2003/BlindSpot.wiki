@@ -69,14 +69,9 @@ Upon navigating to the calendar page, the user can add events to their calendar 
 
 <img width="373" alt="Screenshot 2024-12-06 at 1 13 57 PM" src="https://github.com/user-attachments/assets/2cfea7eb-cf0e-4db0-9ef1-8873e0cad91a">
 
-<img width="372" alt="Screenshot 2024-12-06 at 12 29 01 PM" src="https://github.com/user-attachments/assets/50747bf3-18fd-455a-b2be-9ce84542d98b">
-
 The user will be prompted to answer information about the event. This information covers the title, start-time and end-time, what type of task, and a description of the task:
 
-
-
-They can then hit the + button in the box labeled with the format "Events for Day/Month/year".
-
+<img width="371" alt="Screenshot 2024-12-06 at 1 18 03 PM" src="https://github.com/user-attachments/assets/43c64f7d-e4cb-4c21-946f-de81589c471a">
 
 The user can use the direction arrows on either side of the Month / Year header to select different months or years:
 
