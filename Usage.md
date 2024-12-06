@@ -14,6 +14,8 @@ After creating an account, users using their email and password.
 
 # Sign Up
 
+Upon hitting the sign up here button, the user will be prompted with the following screen where they can input their username, email and password. 
+
 <img width="377" alt="Screenshot 2024-12-05 at 7 51 05 PM" src="https://github.com/user-attachments/assets/d42d44c1-70af-432d-b5ac-ec0a9ef71a4e">
 
 # Surveys 
