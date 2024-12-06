@@ -65,15 +65,15 @@ Users will navigate to the calendar page by clicking the right most icon on the 
 
 <img width="373" alt="Screenshot 2024-12-06 at 12 23 32 PM" src="https://github.com/user-attachments/assets/c901312f-5b26-4049-8887-46ad100eaa35">
 
-Upon navigating to the calendar page, the user can add events to their calendar by tapping which day they'd like to add an event. They can then hit the + button in the box labeled with the format "Events for Day/Month/year".
+Upon navigating to the calendar page, the user can add events to their calendar by tapping which day they'd like to add an event. They can then hit the + button in the box labeled with the format "Events for Day/Month/year" to add an event.
 
-<img width="374" alt="Screenshot 2024-12-06 at 12 21 38 PM" src="https://github.com/user-attachments/assets/b04240b0-7fc6-46a2-b7ec-5ac68d8c5c3d">
-
-The user will add events to their calendar by tapping whichever day they'd like to add an event. They can then hit the + button in the box labeled with the format "Events for Day/Month/year" to fill out a description. 
+<img width="373" alt="Screenshot 2024-12-06 at 12 28 14 PM" src="https://github.com/user-attachments/assets/99d7aa12-09a0-4016-a384-36867c6f3bb9">
 
 <img width="372" alt="Screenshot 2024-12-06 at 12 29 01 PM" src="https://github.com/user-attachments/assets/50747bf3-18fd-455a-b2be-9ce84542d98b">
 
-The description will contain 
+The user will be prompted to answer information about the event. This information covers the title, start-time and end-time, what type of task, and a description of the task:
+
+
 
 They can then hit the + button in the box labeled with the format "Events for Day/Month/year".
 
