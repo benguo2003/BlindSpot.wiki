@@ -3,29 +3,29 @@ After launching BlindSpot, the app will open with this page.
 
 <img width="373" alt="Screenshot 2024-12-05 at 7 43 20 PM" src="https://github.com/user-attachments/assets/41484bc5-06d0-45bb-a6d2-9edfd2acea0f">
 
-First time users will need to create an account by hitting the Sign up here button that is underlined.
+First time users will need to create an account by hitting the Sign up here button that is underlined:
 
 <img width="373" alt="Screenshot 2024-12-05 at 7 43 20 PM" src="https://github.com/user-attachments/assets/bea8515d-0444-4b56-b297-acaa09517974">
 
-After creating an account, users will enter their email and password to sign in. 
+After creating an account, users will enter their email and password to sign in:
 
 <img width="373" alt="Screenshot 2024-12-05 at 8 03 39 PM" src="https://github.com/user-attachments/assets/eab51259-ccfa-4ba9-b005-cde4c1fabc9a">
 
 After first signing in, the app will prompt the user to enter the following questions:
 
-Whether the user is a student or not.
+Whether the user is a student or not:
 
 <img width="379" alt="Screenshot 2024-12-05 at 7 51 37 PM" src="https://github.com/user-attachments/assets/40a24e40-1178-4ccf-ad68-fe01cfed575a">
 
-How old the user is.
+How old the user is:
 
 <img width="373" alt="Screenshot 2024-12-05 at 7 53 20 PM" src="https://github.com/user-attachments/assets/c9f80200-2048-43a6-bd3b-96c70f2bf8e9">
 
-What days the user works.
+What days the user works:
 
 <img width="375" alt="Screenshot 2024-12-05 at 7 53 34 PM" src="https://github.com/user-attachments/assets/a4e69ddd-da62-49be-9dce-8584acddea97">
 
-On the days they do work, what time do they work.
+On the days they do work, what time do they work:
 
 <img width="375" alt="Screenshot 2024-12-05 at 7 53 42 PM" src="https://github.com/user-attachments/assets/b8befe73-7ac1-49d8-9dd1-82c261d717ff">
 
