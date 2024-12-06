@@ -20,9 +20,16 @@ Whether the user is a student or not.
 
 How old the user is.
 
+<img width="373" alt="Screenshot 2024-12-05 at 7 53 20 PM" src="https://github.com/user-attachments/assets/c9f80200-2048-43a6-bd3b-96c70f2bf8e9">
+
 What days the user works.
 
+<img width="375" alt="Screenshot 2024-12-05 at 7 53 34 PM" src="https://github.com/user-attachments/assets/a4e69ddd-da62-49be-9dce-8584acddea97">
+
 On the days they do work, what time do they work.
+
+<img width="375" alt="Screenshot 2024-12-05 at 7 53 42 PM" src="https://github.com/user-attachments/assets/b8befe73-7ac1-49d8-9dd1-82c261d717ff">
+
 
 # Sign Up
 
