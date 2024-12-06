@@ -1,13 +1,23 @@
 # Download 
 Download BlindSpot: https://github.com/benguo2003/BlindSpot
-- either Download the repository or clone it.
+- either download the repository or clone it.
+
+BlindSpot uses [node.js](https://nodejs.org/en/download/package-manager) to run. Please install node js to use BlindSpot.
+
+After downloading node.js as well as the repository, the user will navigate to the repository directory labeled BlindSpot. From there they will run the following command:
+
+npm install
+
+This will download all the packages needed to run BlindSpot
+
+BlindSpot also uses Expo Go. Please make an expo account [here](https://expo.dev).
 
 # Deploy 
 
-To deploy BlindSpot, a number of 
+After BlindSpot's packages are dealt with, the user will use the following command to start the app: 
 
+npx expo start
 
-After downloading BlindSpot, the user will navigate to the directory labeled BlindSpot. 
+The user will then be prompted with the following screen, please follow its directions to launch the app.
 
-To procced, the user will need to have 
 
