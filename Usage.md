@@ -30,7 +30,7 @@ On the days they do work, what time do they work.
 
 <img width="375" alt="Screenshot 2024-12-05 at 7 53 42 PM" src="https://github.com/user-attachments/assets/b8befe73-7ac1-49d8-9dd1-82c261d717ff">
 
-After completing this process, the user will then move on to their schedule. 
+After completing this process, the user will then move on to their # [Heading Link](#Schedule). 
 
 # Sign Up
 
