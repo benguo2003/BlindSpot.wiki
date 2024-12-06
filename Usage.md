@@ -13,3 +13,10 @@ After creating an account, users using their email and password.
 
 
 # Sign Up
+
+# Surveys 
+
+# Schedule 
+
+# Calendar 
+
