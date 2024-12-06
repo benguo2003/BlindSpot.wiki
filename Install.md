@@ -12,6 +12,8 @@ This will download all the packages needed to run BlindSpot
 
 BlindSpot also uses Expo Go. Please make an expo account [here](https://expo.dev).
 
+BlindSpot uses a .env that maps its firebase API keys and OpenAI API keys. 
+
 # Deploy 
 
 After BlindSpot's packages are dealt with, the user will use the following command to start the app: 
