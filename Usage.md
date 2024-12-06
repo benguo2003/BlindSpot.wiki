@@ -65,7 +65,11 @@ Users will navigate to the calendar page by clicking the right most icon on the 
 
 <img width="373" alt="Screenshot 2024-12-06 at 12 23 32 PM" src="https://github.com/user-attachments/assets/c901312f-5b26-4049-8887-46ad100eaa35">
 
-Upon navigating to the calendar page, the user can add events to their calendar by tapping which day they'd like to add an event. They can then hit the + button in the box labeled with the format "Events for Day/Month/year" to add an event.
+Upon navigating to the calendar page, the user can use the direction arrows on either side of the Month / Year header to select different months or years:
+
+<img width="373" alt="Screenshot 2024-12-06 at 12 28 14 PM" src="https://github.com/user-attachments/assets/95917e3f-6ba6-4a83-8562-eeb67e563dea">
+
+The user can add events to their calendar by tapping which day they'd like to add an event. They can then hit the + button in the box labeled with the format "Events for Day/Month/year" to add an event.
 
 <img width="373" alt="Screenshot 2024-12-06 at 1 13 57 PM" src="https://github.com/user-attachments/assets/2cfea7eb-cf0e-4db0-9ef1-8873e0cad91a">
 
@@ -73,9 +77,6 @@ The user will be prompted to answer information about the event. This informatio
 
 <img width="371" alt="Screenshot 2024-12-06 at 1 18 03 PM" src="https://github.com/user-attachments/assets/43c64f7d-e4cb-4c21-946f-de81589c471a">
 
-The user can use the direction arrows on either side of the Month / Year header to select different months or years:
-
-<img width="373" alt="Screenshot 2024-12-06 at 12 28 14 PM" src="https://github.com/user-attachments/assets/95917e3f-6ba6-4a83-8562-eeb67e563dea">
 
 
 
