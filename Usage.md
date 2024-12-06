@@ -37,7 +37,7 @@ Upon hitting the sign up here button, the user will be prompted with the followi
 
 <img width="377" alt="Screenshot 2024-12-05 at 7 51 05 PM" src="https://github.com/user-attachments/assets/d42d44c1-70af-432d-b5ac-ec0a9ef71a4e">
 
-After the user inputs their information, they can then proceed to hit sign up button. The user will then be navigated back to the [sign in](#Sign In) where they will need to reenter their information to sign in. 
+After the user inputs their information, they can then proceed to hit sign up button. The user will then be navigated back to the [Sign In](#Sign In) where they will need to reenter their information to sign in. 
 
 # Surveys 
 Surgery's are designed to help users find their blindspots. This is done by seeing which common tasks the user struggles to complete on time as well as how long it usually take the user to complete said task. 
