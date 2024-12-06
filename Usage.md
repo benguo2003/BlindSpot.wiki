@@ -51,7 +51,7 @@ First, the user answers based on a qualitative description:
 
 <img width="374" alt="Screenshot 2024-12-05 at 10 25 40 PM" src="https://github.com/user-attachments/assets/a1901dc6-b9ac-452c-9bf2-6d48e2fac37f">
 
-Then the use answers using a quantitive description: 
+Then the use answers using a quantitive description(Note: if a user answered they didn't do a task, they will not be asked for a quantitive description): 
 
 <img width="374" alt="Screenshot 2024-12-05 at 10 26 28 PM" src="https://github.com/user-attachments/assets/a3723884-5ae4-4018-a35f-dd35acee0ed0">
 
@@ -77,7 +77,7 @@ The user will be prompted to answer information about the event. This informatio
 
 <img width="371" alt="Screenshot 2024-12-06 at 1 18 03 PM" src="https://github.com/user-attachments/assets/43c64f7d-e4cb-4c21-946f-de81589c471a">
 
-
+Added events will get shown on their [schedules](#Schedule). 
 
 
 
