@@ -42,6 +42,11 @@ After the user inputs their information, they can then proceed to hit sign up bu
 # Surveys 
 Surgery's are designed to help users find their blindspots. This is done by seeing which common tasks the user struggles to complete on time as well as how long it usually take the user to complete said task. 
 
+Users will navigate to the surveys page by clicking the left most icon on the bottom:
+
+<img width="373" alt="Screenshot 2024-12-06 at 12 22 33 PM" src="https://github.com/user-attachments/assets/ba236a03-8a64-4c17-8a1d-2de763aa32d2">
+
+
 First, the user answers based on a qualitative description: 
 
 <img width="374" alt="Screenshot 2024-12-05 at 10 25 40 PM" src="https://github.com/user-attachments/assets/a1901dc6-b9ac-452c-9bf2-6d48e2fac37f">
@@ -55,4 +60,8 @@ After completing the surveys section, the users [schedule](#Schedule) should be 
 # Schedule 
 
 # Calendar 
+
+Users will navigate to the calendar page by clicking the right most icon on the bottom:
+
+<img width="373" alt="Screenshot 2024-12-06 at 12 23 32 PM" src="https://github.com/user-attachments/assets/c901312f-5b26-4049-8887-46ad100eaa35">
 
