@@ -13,12 +13,16 @@ After creating an account, users will enter their email and password to sign in.
 
 After first signing in, the app will prompt the user to enter the following questions:
 
+Whether the user is a student or not.
 <img width="379" alt="Screenshot 2024-12-05 at 7 51 37 PM" src="https://github.com/user-attachments/assets/bd5de6ad-f108-446c-a185-444f1d61440c">
 
+How old the user is.
 <img width="373" alt="Screenshot 2024-12-05 at 7 53 20 PM" src="https://github.com/user-attachments/assets/7b436d1f-89bd-44bf-b463-9f56cd224f89">
 
+What days the user works.
 <img width="375" alt="Screenshot 2024-12-05 at 7 53 34 PM" src="https://github.com/user-attachments/assets/d0944fa4-f7b1-48c1-be1f-1bae5140b6cb">
 
+On the days they do work, what time do they work.
 <img width="375" alt="Screenshot 2024-12-05 at 7 53 42 PM" src="https://github.com/user-attachments/assets/727a98e9-c750-4ecc-8489-deadb018504d">
 
 
