@@ -15,6 +15,7 @@ After creating an account, users will enter their email and password to sign in.
 After first signing in, the app will prompt the user to enter the following questions:
 
 Whether the user is a student or not.
+
 <img width="379" alt="Screenshot 2024-12-05 at 7 51 37 PM" src="https://github.com/user-attachments/assets/40a24e40-1178-4ccf-ad68-fe01cfed575a">
 
 How old the user is.
