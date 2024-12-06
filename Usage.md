@@ -50,7 +50,7 @@ Then the use answers using a quantitive description:
 
 <img width="374" alt="Screenshot 2024-12-05 at 10 26 28 PM" src="https://github.com/user-attachments/assets/a3723884-5ae4-4018-a35f-dd35acee0ed0">
 
-After completing the surveys section, the users calendar should be filled with events that reflect their survey answers. 
+After completing the surveys section, the users [schedule](#Schedule) should be filled with events that reflect their survey answers. 
 
 # Schedule 
 
