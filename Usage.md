@@ -40,7 +40,7 @@ Upon hitting the sign up here button, the user will be prompted with the followi
 After the user inputs their information, they can then proceed to hit sign up button. The user will then be navigated back to the [sign in](#Sign-In) page where they will need to reenter their information to sign in. 
 
 # Surveys 
-Surgery's are designed to help users find their blindspots. This is done by seeing which common tasks the user struggles to complete on time as well as how long it usually take the user to complete said task. 
+Surveys are designed to help users find their blindspots. This is done by seeing which common tasks the user struggles to complete on time as well as how long it usually take the user to complete said task. 
 
 Users will navigate to the surveys page by clicking the left most icon on the bottom:
 
