@@ -90,9 +90,14 @@ The user can add events to their calendar by tapping which day they'd like to ad
 
 <img width="373" alt="Screenshot 2024-12-06 at 1 13 57 PM" src="https://github.com/user-attachments/assets/2cfea7eb-cf0e-4db0-9ef1-8873e0cad91a">
 
-The user will be prompted to answer information about the event. This information covers the title, start-time and end-time, what type of task, and a description of the task:
+The user will be prompted to answer information about the event. This information covers the title, start time and end time, what type of task, and a description of the task:
 
 <img width="371" alt="Screenshot 2024-12-06 at 1 18 03 PM" src="https://github.com/user-attachments/assets/43c64f7d-e4cb-4c21-946f-de81589c471a">
+
+For start time and end time, upon clicking a box with a time the following scroll wheel will pop up that the user can use to select time and date:
+
+<img width="373" alt="Screenshot 2024-12-06 at 5 00 53 PM" src="https://github.com/user-attachments/assets/f2fdc0e6-22aa-4591-b4f3-609992f57b2c">
+
 
 Added events will get shown on their [schedules](#Schedule). 
 
