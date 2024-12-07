@@ -94,7 +94,7 @@ The user will be prompted to answer information about the event. This informatio
 
 <img width="371" alt="Screenshot 2024-12-06 at 1 18 03 PM" src="https://github.com/user-attachments/assets/43c64f7d-e4cb-4c21-946f-de81589c471a">
 
-For start time and end time, upon clicking a box with a time the following scroll wheel will pop up that the user can use to select time and date:
+For start time and end time, upon clicking either dark grey box with a time the following scroll wheel will pop up that the user can use to select time and date:
 
 <img width="373" alt="Screenshot 2024-12-06 at 5 00 53 PM" src="https://github.com/user-attachments/assets/f2fdc0e6-22aa-4591-b4f3-609992f57b2c">
 
